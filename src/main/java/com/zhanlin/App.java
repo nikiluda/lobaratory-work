@@ -1,13 +1,9 @@
 package com.zhanlin;
 
-/**
- * Hello world!
- *
- */
-public class App 
-{
-    public static void main( String[] args )
-    {
-        System.out.println( "Hello World!" );
+import com.zhanlin.lobaratory_work_1.Main;
+
+public class App {
+    public static void main(String[] args) {
+        Main.main(args);
     }
 }

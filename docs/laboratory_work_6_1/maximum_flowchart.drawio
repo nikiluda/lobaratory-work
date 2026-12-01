@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" modified="2026-10-01T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="maximum-flowchart" name="Лабораторная работа 6.1">
+    <mxGraphModel dx="900" dy="1300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Блок-схема алгоритма" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="285" y="30" width="320" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Начало" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="340" y="100" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="array" value="Задать константный массив A&lt;br&gt;из 15 целых чисел" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="init" value="max = A[0]&lt;br&gt;count = 1&lt;br&gt;i = 1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="320" y="320" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" value="i &lt; 15?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="335" y="450" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="greater" value="A[i] &gt; max?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="335" y="600" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="newmax" value="max = A[i]&lt;br&gt;count = 1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="610" y="615" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="equal" value="A[i] = max?" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="335" y="750" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="increase" value="count = count + 1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="610" y="765" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="next" value="i = i + 1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="340" y="900" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="output" value="Вывести max и count" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="70" y="465" width="230" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Конец" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="85" y="590" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="array"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="array" target="init"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="init" target="loop"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="loop" target="greater"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="loop" target="output"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="greater" target="newmax"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="greater" target="equal"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="equal" target="increase"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" value="Нет" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="equal" target="next"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="newmax" target="next"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="increase" target="next"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="next" target="loop">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="850" y="930" /><mxPoint x="850" y="500" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="output" target="end"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

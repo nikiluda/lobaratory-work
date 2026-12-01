@@ -17,7 +17,7 @@ public class Main {
 
         System.out.println("Сумма: " + sum);
 
-        HugeInteger difference = first.subtractHugeIntegers(second);
+        HugeInteger difference = first.substractHugeIntegers(second);
 
         System.out.println("Разность: " + difference);
 
